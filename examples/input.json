@@ -1,0 +1,50 @@
+[
+  {
+    "id": "msg-001",
+    "channel": "web_form",
+    "received_at": "2026-11-03T09:14:00Z",
+    "sender": "Laura Becker <laura.becker@nordwind-logistics.de>",
+    "subject": "Pricing for 60 seats",
+    "body": "Hi,\n\nWe're evaluating tools for our dispatch team and would like a quote for around 60 seats on the annual plan. Is there an enterprise tier with SSO? We'd also love a demo next week if possible.\n\nThanks,\nLaura Becker\nOperations Lead, Nordwind Logistics\n+49 40 1234 5678"
+  },
+  {
+    "id": "msg-002",
+    "channel": "email",
+    "received_at": "2026-11-03T09:40:00Z",
+    "sender": "ops@brightcart.io",
+    "subject": "URGENT: dashboard returns 500 for all users",
+    "body": "Since this morning every user on our account gets a 500 error when opening the dashboard. Production is down for our whole support team. Please help ASAP.\n\nMark\nBrightCart"
+  },
+  {
+    "id": "msg-003",
+    "channel": "email",
+    "received_at": "2026-11-03T10:02:00Z",
+    "sender": "Sam Ortiz <sam.ortiz@gmail.com>",
+    "subject": "Charged twice this month",
+    "body": "Hello, I was charged twice for my November subscription and nobody has answered my last two emails. This is really frustrating. I want a refund for the duplicate charge or I'll cancel my account."
+  },
+  {
+    "id": "msg-004",
+    "channel": "web_form",
+    "received_at": "2026-11-03T11:25:00Z",
+    "sender": "Priya Nair <priya@stackmint.com>",
+    "subject": "Integration partnership",
+    "body": "Hi there, I'm Priya from StackMint. We build a CRM for small agencies and many of our customers already use your product. Would you be open to an integration partnership and some co-marketing next quarter?\n\nBest,\nPriya Nair"
+  },
+  {
+    "id": "msg-005",
+    "channel": "email",
+    "received_at": "2026-11-03T12:10:00Z",
+    "sender": "j.kim@fastmail.com",
+    "subject": "Can't reset my password",
+    "body": "Hi, the password reset email never arrives. I checked spam too. How do I get back into my account?\n\nThanks,\nJoon Kim"
+  },
+  {
+    "id": "msg-006",
+    "channel": "web_form",
+    "received_at": "2026-11-03T13:45:00Z",
+    "sender": "",
+    "subject": "",
+    "body": "Hello, do you have offices in Europe? Just curious where the company is based."
+  }
+]

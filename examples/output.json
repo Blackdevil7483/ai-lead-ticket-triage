@@ -1,0 +1,98 @@
+[
+  {
+    "message_id": "msg-001",
+    "category": "sales",
+    "priority": "high",
+    "summary": "Pricing for 60 seats",
+    "need": "We're evaluating tools for our dispatch team and would like a quote for around 60 seats on the annual plan.",
+    "contact": {
+      "name": "Laura Becker",
+      "email": "laura.becker@nordwind-logistics.de",
+      "company": "Nordwind Logistics",
+      "phone": "+49 40 1234 5678"
+    },
+    "draft_reply": "Hi Laura,\n\nThanks for your interest! I'd be glad to walk you through our plans and pricing. Could you share roughly how many people will use it and when you're hoping to start? Happy to set up a short call at a time that suits you. You'll hear from us today.\n\nBest regards,\nThe Support Team",
+    "confidence": 0.9,
+    "engine": "rules"
+  },
+  {
+    "message_id": "msg-002",
+    "category": "support",
+    "priority": "urgent",
+    "summary": "URGENT: dashboard returns 500 for all users",
+    "need": "Since this morning every user on our account gets a 500 error when opening the dashboard.",
+    "contact": {
+      "name": null,
+      "email": "ops@brightcart.io",
+      "company": "Brightcart",
+      "phone": null
+    },
+    "draft_reply": "Hi there,\n\nThanks for reaching out, and sorry for the trouble. I've logged this with our support team and we're looking into it. If you can, please reply with any error messages or screenshots -- it helps us fix things faster. You'll hear from us within the hour.\n\nBest regards,\nThe Support Team",
+    "confidence": 0.9,
+    "engine": "rules"
+  },
+  {
+    "message_id": "msg-003",
+    "category": "complaint",
+    "priority": "high",
+    "summary": "Charged twice this month",
+    "need": "I was charged twice for my November subscription and nobody has answered my last two emails.",
+    "contact": {
+      "name": "Sam Ortiz",
+      "email": "sam.ortiz@gmail.com",
+      "company": null,
+      "phone": null
+    },
+    "draft_reply": "Hi Sam,\n\nI'm sorry about your experience -- that's not the standard we aim for. I've passed this to a senior member of our team, who will review your account and get back to you personally. You'll hear from us today.\n\nBest regards,\nThe Support Team",
+    "confidence": 0.8,
+    "engine": "rules"
+  },
+  {
+    "message_id": "msg-004",
+    "category": "partnership",
+    "priority": "low",
+    "summary": "Integration partnership",
+    "need": "I'm Priya from StackMint.",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@stackmint.com",
+      "company": "Stackmint",
+      "phone": null
+    },
+    "draft_reply": "Hi Priya,\n\nThanks for thinking of us. We're always open to good partnerships. I've shared your note with the right person on our side, and they'll follow up to find a time to talk. We usually reply within two business days.\n\nBest regards,\nThe Support Team",
+    "confidence": 0.9,
+    "engine": "rules"
+  },
+  {
+    "message_id": "msg-005",
+    "category": "support",
+    "priority": "medium",
+    "summary": "Can't reset my password",
+    "need": "The password reset email never arrives.",
+    "contact": {
+      "name": "Joon Kim",
+      "email": "j.kim@fastmail.com",
+      "company": null,
+      "phone": null
+    },
+    "draft_reply": "Hi Joon,\n\nThanks for reaching out, and sorry for the trouble. I've logged this with our support team and we're looking into it. If you can, please reply with any error messages or screenshots -- it helps us fix things faster. We usually reply within one business day.\n\nBest regards,\nThe Support Team",
+    "confidence": 0.9,
+    "engine": "rules"
+  },
+  {
+    "message_id": "msg-006",
+    "category": "other",
+    "priority": "low",
+    "summary": "Do you have offices in Europe?",
+    "need": "Do you have offices in Europe?",
+    "contact": {
+      "name": null,
+      "email": null,
+      "company": null,
+      "phone": null
+    },
+    "draft_reply": "Hi there,\n\nThanks for your message. We've received it and someone from our team will get back to you shortly. We usually reply within two business days.\n\nBest regards,\nThe Support Team",
+    "confidence": 0.3,
+    "engine": "rules"
+  }
+]
