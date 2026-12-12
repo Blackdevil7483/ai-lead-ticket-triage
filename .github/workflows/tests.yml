@@ -15,6 +15,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install pytest
+      - run: pip install -r requirements.txt
       - run: python -m pytest -q
       - run: python -m triage run examples/input.json --offline > /dev/null
