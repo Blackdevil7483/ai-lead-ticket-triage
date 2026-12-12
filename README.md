@@ -144,6 +144,16 @@ pip install pytest
 python -m pytest -q
 ```
 
+## Limitations & next steps
+
+- **Tested on synthetic messages only.** The examples and tests use made-up leads and tickets. Real inboxes have forwarded threads, quoted replies and signatures in other languages, which the regex extraction will sometimes miss.
+- **The offline engine is keyword-based.** It's there so the project runs without a key; it's noticeably less accurate than the LLM path on vague or sarcastic messages.
+- **English only.** Prompts, rules and reply drafts assume English input.
+- **No inbox connection yet.** Input is JSON or an HTTP POST. Reading a real mailbox would mean an IMAP poller (or an n8n Gmail trigger) that feeds `POST /triage`.
+- **SQLite is single-node.** Fine for one team; for several workers, swap the store for Postgres.
+
+Next: an IMAP/Gmail input, a small review UI for the priority queue, and a labelled set of real (anonymised) messages to measure accuracy properly.
+
 ## About the data
 
 Every message in `examples/` is synthetic: names, companies, emails and phone numbers are made up for testing.
