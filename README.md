@@ -8,6 +8,16 @@
 
 Works with any OpenAI-compatible model (Groq, Gemini, OpenRouter, local Ollama) and also runs **fully offline** with a keyword engine, so you can try it without an API key or a credit card.
 
+**Who it's for:** small SaaS teams and agencies that get dozens of form submissions and support emails a day and want the first pass (sorting, contact capture, a draft reply) done before a person opens the inbox.
+
+## See it run
+
+Offline mode on the sample messages, then the HTTP endpoint a web form or n8n would call:
+
+![priority queue](docs/p1-queue.png)
+
+![HTTP endpoint](docs/p1-api.png)
+
 ---
 
 ## How it works
@@ -117,6 +127,12 @@ python -m triage serve --port 8000
 curl -X POST localhost:8000/triage \
   -H "Content-Type: application/json" \
   -d '{"id": "web-42", "sender": "Ana <ana@acme.io>", "subject": "Demo", "body": "Can we book a demo for 30 users?"}'
+```
+
+Or in Docker (listens on `0.0.0.0`, so n8n or another container can reach it):
+
+```bash
+docker build -t lead-triage . && docker run -p 8000:8000 --env-file .env lead-triage
 ```
 
 In n8n: *Webhook* (form submission) → *HTTP Request* to `/triage` → *Switch* on `priority` → Slack / email / Google Sheets.
