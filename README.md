@@ -68,7 +68,7 @@ No dependencies beyond Python 3.10+. To use a model, copy the env file and add a
 cp .env.example .env      # set TRIAGE_API_BASE, TRIAGE_API_KEY, TRIAGE_MODEL
 python -m triage run examples/input.json -o results.json
 ```
-
+On Windows Command Prompt (cmd), use copy .env.example .env instead of cp.
 ### Commands
 
 ```bash
@@ -177,4 +177,3 @@ Every message in `examples/` is synthetic: names, companies, emails and phone nu
 ## License
 
 MIT
-i'm here
